@@ -32,7 +32,6 @@ I enjoy learning new technologies, solving problems, and developing creative pro
 ---
 
 
----
 
 ### 📫 Connect With Me
 
