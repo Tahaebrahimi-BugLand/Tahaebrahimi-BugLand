@@ -1,16 +1,54 @@
-## Hi there 👋
+# 👋 Hi, I'm Taha Ebrahimi
 
-<!--
-**Tahaebrahimi-BugLand/Tahaebrahimi-BugLand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧑‍💻 Python & Django Developer | Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a web developer passionate about programming, technology, and building practical digital experiences.
+
+I enjoy learning new technologies, solving problems, and developing creative projects.
+
+---
+
+### 🚀 About Me
+
+- 💻 Focused on Python and Django development
+- 🌐 Interested in Backend and Frontend Development
+- 📚 Always learning and improving my skills
+- 🛠️ Building projects under my personal brand, **BugLand**
+
+---
+
+### 🧰 Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,bootstrap,js,mysql,git,github,pycharm" />
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Tahaebrahimi-BugLand&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahaebrahimi-BugLand&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: [Tahaebrahimi-BugLand](https://github.com/Tahaebrahimi-BugLand)
+
+---
+
+<p align="center">
+  <b>Building ideas into reality with code. 💙</b>
+</p>
+
+<p align="center">
+  © 2026 Taha Ebrahimi | BugLand
+</p>
