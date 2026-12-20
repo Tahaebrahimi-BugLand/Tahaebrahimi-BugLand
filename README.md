@@ -56,3 +56,18 @@ I enjoy learning new technologies, solving problems, and developing creative pro
 <p align="center">
   © 2026 Taha Ebrahimi | BugLand
 </p>
+
+
+---
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tahaebrahimi-BugLand&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph">
+</p>
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Tahaebrahimi-BugLand&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies">
+</p>
