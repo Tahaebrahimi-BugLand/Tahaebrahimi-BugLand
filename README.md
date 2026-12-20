@@ -51,3 +51,27 @@ I enjoy learning new technologies, solving problems, and developing creative pro
 ---
 
 
+### 💼 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🌐 BugLand Portfolio</h3>
+      Personal portfolio built with Django, HTML, CSS and JavaScript.
+      <br><br>
+      <b>Tech:</b> Python, Django, JavaScript
+      <br>
+      <a href="https://github.com/Tahaebrahimi-BugLand">View Repository</a>
+    </td>
+    <td width="50%">
+      <h3>🚗 Car Store</h3>
+      A simple car sales website with search, product details and shopping cart.
+      <br><br>
+      <b>Tech:</b> HTML, CSS, JavaScript
+      <br>
+      <a href="https://github.com/Tahaebrahimi-BugLand">View Repository</a>
+    </td>
+  </tr>
+</table>
+
+
