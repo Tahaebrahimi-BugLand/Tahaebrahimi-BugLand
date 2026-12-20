@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.jpg" width="100%" alt="Taha Ebrahimi - BugLand">
+</p>
+
 # 👋 Hi, I'm Taha Ebrahimi
 
 ### 🧑‍💻 Python & Django Developer | Web Developer
