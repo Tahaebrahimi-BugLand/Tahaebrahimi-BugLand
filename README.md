@@ -31,15 +31,6 @@ I enjoy learning new technologies, solving problems, and developing creative pro
 
 ---
 
-### 📊 GitHub Statistics
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Tahaebrahimi-BugLand&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahaebrahimi-BugLand&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
@@ -60,14 +51,4 @@ I enjoy learning new technologies, solving problems, and developing creative pro
 
 ---
 
-### 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tahaebrahimi-BugLand&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph">
-</p>
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Tahaebrahimi-BugLand&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" alt="GitHub Trophies">
-</p>
